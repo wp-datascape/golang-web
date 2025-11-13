@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{.Title}}</title>
+  </head>
+  <body>
+    {{if and .Name .Add.Street}}
+    <h1>Hello, {{.Name}}</h1>
+    <h1>Address, {{.Add.Street}}</h1>
+    {{else if not .Add.Street }}
+    <h1>Hello, {{.Name}}</h1>
+    {{else if not .Name}}
+    <h1>Address, {{.Add.Street}}</h1>
+    {{else}}
+    <h1>Hello</h1>
+    {{ end }}
+  </body>
+</html>
